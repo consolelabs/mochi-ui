@@ -35,7 +35,7 @@ function isIncludedComponentName(input: string) {
 
 const baseBrand = {
   brandTitle: 'Mochi UI',
-  brandUrl: 'https://www.mochiui.com/',
+  brandUrl: 'https://github.com/consolelabs/mochi-ui',
   brandTarget: '_self',
 }
 

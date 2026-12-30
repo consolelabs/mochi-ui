@@ -3,8 +3,7 @@
 The Footer component is used for display site information and navigation on the
 bottom of your site.
 
-For further details, visit our
-[Footer Documentation](https://ds.mochiui.com/?path=/docs/layout-footer--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

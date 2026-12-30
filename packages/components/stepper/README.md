@@ -4,8 +4,7 @@ The Stepper component is used for ...
 
 > This is an internal utility, not intended for public usage.
 
-For further details, visit our
-[Stepper Documentation](https://ds.mochiui.com/?path=/docs/data-display-stepper--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

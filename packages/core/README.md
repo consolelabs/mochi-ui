@@ -3,8 +3,7 @@
 The core package includes all essential components and elements required for
 developing React web applications using the Mochi design system.
 
-For further details, visit our
-[Setup Documentation](https://ds.mochiui.com/?path=/docs/introduction-installation--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

@@ -2,8 +2,7 @@
 
 Icon Button component is the button adorned with an easily recognizable icon.
 
-For further details, visit our
-[Icon Button Documentation](https://ds.mochiui.com/?path=/docs/components-iconbutton--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

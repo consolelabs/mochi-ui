@@ -2,8 +2,7 @@
 
 A set of icons to use in Mochi's design system.
 
-For further details, visit our
-[Icons Documentation](https://ds.mochiui.com/?path=/docs/icons-list--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

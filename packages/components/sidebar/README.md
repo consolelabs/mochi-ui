@@ -3,8 +3,7 @@
 Sidebar is a navigational component positioned on the side of a user interface,
 providing quick access to essential features, menus, or sections.
 
-For further details, visit our
-[Sidebar Documentation](https://ds.mochiui.com/?path=/story/components-sidebar--default).
+The documentation site for this package is gone.
 
 ## Installation
 

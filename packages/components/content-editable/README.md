@@ -4,8 +4,7 @@ The ContentEditable component is used for a div with editable contents
 
 > This is an internal utility, not intended for public usage.
 
-For further details, visit our
-[ContentEditable Documentation](https://ds.mochiui.com/?path=/docs/form-content-editable--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

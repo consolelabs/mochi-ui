@@ -2,8 +2,7 @@
 
 Table component is used to display tabular data using rows and columns.
 
-For further details, visit our
-[Table Documentation](https://ds.mochiui.com/?path=/docs/components-table--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

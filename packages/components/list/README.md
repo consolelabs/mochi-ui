@@ -3,8 +3,7 @@
 List component structures and displays a collection of items in an organized
 format.
 
-For further details, visit our
-[List Documentation](https://ds.mochiui.com/?path=/docs/components-list--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

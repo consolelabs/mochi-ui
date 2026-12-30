@@ -3,8 +3,7 @@
 Top Bar component provides a clean and organized space at the top of the page to
 showcase important information, such as page titles or navigation elements.
 
-For further details, visit our
-[Top Bar Documentation](https://ds.mochiui.com/?path=/docs/components-topbar--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

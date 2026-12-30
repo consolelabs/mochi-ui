@@ -3,8 +3,7 @@
 Toggle Button Group component enables seamless toggling between states,
 supporting both multi-selection and single-selection configurations.
 
-For further details, visit our
-[Toggle Button Documentation](https://ds.mochiui.com/?path=/story/components-togglebutton--default).
+The documentation site for this package is gone.
 
 ## Installation
 

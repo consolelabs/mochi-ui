@@ -1,4 +1,4 @@
-> **Status (2026-09-04):** frozen. MochiUI has had no development since 2024; https://mochiui.com still serves the docs. Its one remaining consumer is the sticker site in `consolelabs/console-apps`. Kept public for that and for reference; no releases planned.
+> **Status (2026-09-04):** frozen. MochiUI has had no development since 2024, and its documentation site is gone. Its one remaining consumer is the sticker site in `consolelabs/console-apps`. Kept public for that and for reference; no releases planned.
 
 <p align="center">
   <a href="https://github.com/consolelabs/mochi-ui">
@@ -21,8 +21,7 @@ the development of cutting-edge web interfaces.
 
 - For contribution details, see our
   [Contribution Guidelines](./CONTRIBUTING.md).
-- Explore our [UI Documentation](https://ds.mochiui.com/) for design system
-  insights.
+- The design system documentation site is gone.
 
 ## Community
 

@@ -3,8 +3,7 @@
 Value Change component visually conveys up or down trends, representing changes
 with a specific statistical value.
 
-For further details, visit our
-[Value Change Documentation](https://ds.mochiui.com/?path=/docs/data-display-valuechange--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

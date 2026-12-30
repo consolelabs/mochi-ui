@@ -4,8 +4,7 @@ Page Header component is designed to encapsulate essential details about the
 current page like page title and description. You can also integrate interactive
 elements, such as buttons and selects, directly into the header.
 
-For further details, visit our
-[Page Header Documentation](https://ds.mochiui.com/?path=/docs/components-pageheader--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

@@ -2,8 +2,7 @@
 
 Dropdown component displays list of actions or options that a user can choose.
 
-For further details, visit our
-[Dropdown Documentation](https://ds.mochiui.com/?path=/docs/components-dropdown--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

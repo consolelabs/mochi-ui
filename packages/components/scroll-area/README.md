@@ -5,8 +5,7 @@ functionality
 
 > This is an internal utility, not intended for public usage.
 
-For further details, visit our
-[ScrollArea Documentation](https://ds.mochiui.com/?path=/docs/layout-scroll-area--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

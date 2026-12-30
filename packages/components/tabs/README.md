@@ -3,8 +3,7 @@
 Tabs component organizes content into multiple sections and allow users to
 navigate between them.
 
-For further details, visit our
-[Tabs Documentation](https://ds.mochiui.com/?path=/story/components-tabs--default).
+The documentation site for this package is gone.
 
 ## Installation
 

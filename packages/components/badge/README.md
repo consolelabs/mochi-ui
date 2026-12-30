@@ -3,8 +3,7 @@
 Badge component is used as a small numerical value or status descriptor for UI
 elements.
 
-For further details, visit our
-[Badge Documentation](https://ds.mochiui.com/?path=/docs/components-badge--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

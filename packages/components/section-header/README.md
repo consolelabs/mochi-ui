@@ -4,8 +4,7 @@ Section Header component is designed to encapsulate essential details unique to
 a section, such as title and description, and also interactive elements as well
 (buttons, selects, etc.).
 
-For further details, visit our
-[Section Header Documentation](https://ds.mochiui.com/?path=/docs/components-sectionheader--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

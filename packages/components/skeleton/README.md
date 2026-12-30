@@ -5,8 +5,7 @@ shape of a component.
 
 > This is an internal utility, not intended for public usage.
 
-For further details, visit our
-[Skeleton Documentation](https://ds.mochiui.com/?path=/docs/data-display-skeleton--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

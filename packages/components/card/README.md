@@ -5,8 +5,7 @@ content
 
 > This is an internal utility, not intended for public usage.
 
-For further details, visit our
-[Card Documentation](https://ds.mochiui.com/?path=/docs/data-display-card--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

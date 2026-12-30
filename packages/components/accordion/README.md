@@ -3,8 +3,7 @@
 Accordion component displays a list of high-level options that can
 expand/collapse to reveal more information.
 
-For further details, visit our
-[Accordion Documentation](https://ds.mochiui.com/?path=/docs/components-accordion--docs).
+The documentation site for this package is gone.
 
 ## Installation
 
