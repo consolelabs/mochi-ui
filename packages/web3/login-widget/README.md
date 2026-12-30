@@ -3,8 +3,7 @@
 Login Widget component empowers users with access to the web3 application by
 offering diverse login options through various web3 wallets.
 
-For further details, visit our
-[Login Widget Documentation](https://ds.mochiui.com/?path=/docs/components-loginwidget--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

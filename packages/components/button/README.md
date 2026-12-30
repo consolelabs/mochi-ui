@@ -2,8 +2,7 @@
 
 Button component allows users to perform actions and choose with a single tap.
 
-For further details, visit our
-[Button Documentation](https://ds.mochiui.com/?path=/docs/components-button--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

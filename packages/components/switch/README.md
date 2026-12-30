@@ -3,8 +3,7 @@
 The Switch component is used as an alternative between checked and not checked
 states.
 
-For further details, visit our
-[Switch Documentation](https://ds.mochiui.com/?path=/docs/components-switch--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

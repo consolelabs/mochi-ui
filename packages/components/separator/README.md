@@ -3,8 +3,7 @@
 Separator component creates a clear distinction or spacing between content
 sections or items.
 
-For further details, visit our
-[Separator Documentation](https://ds.mochiui.com/?path=/docs/components-separator--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

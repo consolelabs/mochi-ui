@@ -4,8 +4,7 @@ The ConnectWalletWidget component is used for ...
 
 > This is an internal utility, not intended for public usage.
 
-For further details, visit our
-[ConnectWalletWidget Documentation](https://ds.mochiui.com/?path=/docs/components-connect-wallet-widget--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

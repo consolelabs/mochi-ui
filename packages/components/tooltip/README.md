@@ -3,8 +3,7 @@
 Tooltip component displays a brief, informative message that appears when a user
 interacts with an element.
 
-For further details, visit our
-[Tooltip Documentation](https://ds.mochiui.com/?path=/docs/components-tooltip--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

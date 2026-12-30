@@ -4,8 +4,7 @@ Avatar Group component displays a collection of Avatar components, offering a
 clean and organized presentation of user representations within your
 application.
 
-For further details, visit our
-[Avatar Documentation](https://ds.mochiui.com/?path=/docs/media-icons-avatar--docs#avatar-group).
+The documentation site for this package is gone.
 
 ## Installation
 

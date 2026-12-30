@@ -2,8 +2,7 @@
 
 Logo component is used to display the logo and brand name of the application
 
-For further details, visit our
-[Logo Documentation](https://ds.mochiui.com/?path=/docs/components-logo--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

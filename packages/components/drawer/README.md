@@ -3,8 +3,7 @@
 Drawer component offers a space-saving solution for displaying additional
 content or options with smooth sliding transitions.
 
-For further details, visit our
-[Modal Documentation](https://ds.mochiui.com/?path=/docs/overlay-drawer--docs).
+The documentation site for this package is gone.
 
 ## Installation
 

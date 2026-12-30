@@ -3,8 +3,7 @@
 Input component allows users to enter text. It can be used to get user inputs in
 forms, search fields, and more.
 
-For further details, visit our
-[Input Documentation](https://ds.mochiui.com/?path=/docs/components-input--docs).
+The documentation site for this package is gone.
 
 ## Installation
 
